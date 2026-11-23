@@ -74,6 +74,26 @@
     "autoSynced": true
   },
   {
+    "title": "Administrative forms in primary care: Sharing the load",
+    "authors": [
+      "T Garvock-de Montbrun",
+      "N Ejaz",
+      "S Nihal",
+      "R Theal",
+      "S Choudhury"
+    ],
+    "venue": "The Annals of Family Medicine 24 (Supplement 1)",
+    "link": "",
+    "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:L7CI7m0gUJcC",
+    "citationId": "EzCD7v0AAAAJ:L7CI7m0gUJcC",
+    "citedBy": 0,
+    "abstract": "",
+    "thumbnail": "",
+    "tags": [],
+    "year": 2026,
+    "autoSynced": true
+  },
+  {
     "title": "Regime-aware causal Bayesian forecasting for non-stationary time series",
     "authors": [
       "B Mossop",
@@ -496,7 +516,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:_Re3VWB3Y0AC",
     "citationId": "EzCD7v0AAAAJ:_Re3VWB3Y0AC",
-    "citedBy": 57,
+    "citedBy": 59,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -613,7 +633,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:uLbwQdceFCQC",
     "citationId": "EzCD7v0AAAAJ:uLbwQdceFCQC",
-    "citedBy": 28,
+    "citedBy": 29,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -634,7 +654,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:PR6Y55bgFSsC",
     "citationId": "EzCD7v0AAAAJ:PR6Y55bgFSsC",
-    "citedBy": 5,
+    "citedBy": 6,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -735,7 +755,7 @@
     "year": 2024,
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:JoZmwDi-zQgC",
     "citationId": "EzCD7v0AAAAJ:JoZmwDi-zQgC",
-    "citedBy": 71
+    "citedBy": 72
   },
   {
     "title": "Next-Generation Vehicle Platooning: Leveraging Quantum Long Short-Term Memory Networks",
@@ -908,7 +928,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:eq2jaN3J8jMC",
     "citationId": "EzCD7v0AAAAJ:eq2jaN3J8jMC",
-    "citedBy": 11,
+    "citedBy": 12,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -926,7 +946,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:t6usbXjVLHcC",
     "citationId": "EzCD7v0AAAAJ:t6usbXjVLHcC",
-    "citedBy": 76,
+    "citedBy": 77,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -1152,7 +1172,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:V3AGJWp-ZtQC",
     "citationId": "EzCD7v0AAAAJ:V3AGJWp-ZtQC",
-    "citedBy": 7,
+    "citedBy": 8,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -1261,23 +1281,6 @@
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:q3oQSFYPqjQC",
     "citationId": "EzCD7v0AAAAJ:q3oQSFYPqjQC",
     "citedBy": 11,
-    "abstract": "",
-    "thumbnail": "",
-    "tags": [],
-    "year": 2022,
-    "autoSynced": true
-  },
-  {
-    "title": "Designing a deep Q-learning model with edge-level training for multi-level task offloading in edge computing networks",
-    "authors": [
-      "A Zendebudi",
-      "S Choudhury"
-    ],
-    "venue": "Applied Sciences 12 (20), 10664",
-    "link": "",
-    "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:D_sINldO8mEC",
-    "citationId": "EzCD7v0AAAAJ:D_sINldO8mEC",
-    "citedBy": 4,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -1401,6 +1404,23 @@
     "autoSynced": true
   },
   {
+    "title": "Designing a deep Q-learning model with edge-level training for multi-level task offloading in edge computing networks",
+    "authors": [
+      "A Zendebudi",
+      "S Choudhury"
+    ],
+    "venue": "Applied Sciences 12 (20), 10664",
+    "link": "",
+    "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:D_sINldO8mEC",
+    "citationId": "EzCD7v0AAAAJ:D_sINldO8mEC",
+    "citedBy": 4,
+    "abstract": "",
+    "thumbnail": "",
+    "tags": [],
+    "year": 2022,
+    "autoSynced": true
+  },
+  {
     "title": "Optimal Models for Distributing Vaccines in a Pandemic.",
     "authors": [
       "MY Hassan",
@@ -1430,7 +1450,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:geHnlv5EZngC",
     "citationId": "EzCD7v0AAAAJ:geHnlv5EZngC",
-    "citedBy": 12,
+    "citedBy": 14,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -1520,7 +1540,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:tOudhMTPpwUC",
     "citationId": "EzCD7v0AAAAJ:tOudhMTPpwUC",
-    "citedBy": 22,
+    "citedBy": 23,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -1646,7 +1666,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:nb7KW1ujOQ8C",
     "citationId": "EzCD7v0AAAAJ:nb7KW1ujOQ8C",
-    "citedBy": 31,
+    "citedBy": 32,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
@@ -1846,7 +1866,7 @@
     ],
     "venue": "ICC 2020-2020 IEEE International Conference on Communications (ICC), 1-7",
     "link": "",
-    "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:pyW8ca7W8N0C",
+    "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:pyW8ca7W8N0C",
     "citationId": "EzCD7v0AAAAJ:pyW8ca7W8N0C",
     "citedBy": 10,
     "abstract": "",
@@ -2037,7 +2057,7 @@
     "link": "",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EzCD7v0AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=EzCD7v0AAAAJ:lSLTfruPkqcC",
     "citationId": "EzCD7v0AAAAJ:lSLTfruPkqcC",
-    "citedBy": 19,
+    "citedBy": 20,
     "abstract": "",
     "thumbnail": "",
     "tags": [],
